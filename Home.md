@@ -1,4 +1,4 @@
-Qui di seguito poui trovare una breve descrizione di come ho ragionato per sviluppare il codice e gli strumenti che ho usato :smiley: 
+Qui di seguito poui trovare una breve descrizione degli strumenti che ho usato :smiley: 
 # Xampp
 Xampp è un software che permette di emulare un server in locale (localhost), molto comodo e utile e utilizza apache 2.
 Per installare Xampp da linux basta ascaricare il file .run reperibile a [questa pegina](https://www.apachefriends.org/it/download.html) e da terminale digitare: 
