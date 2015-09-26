@@ -1,3 +1,5 @@
+# Come ho lavorato
+Utilizzo solo Linux perciò non ho la più pallida idea di come lavorano i software che ho usato sotto altri sistemi operativi :+1: 
 Qui di seguito poui trovare una breve descrizione degli strumenti che ho usato :smiley: 
 # Xampp
 Xampp è un software che permette di emulare un server in locale (localhost), molto comodo e utile e utilizza apache 2.
