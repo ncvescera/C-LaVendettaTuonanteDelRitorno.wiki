@@ -1,2 +1,2 @@
-Ecco le principali funzioni che ho usato 
+Ecco le principali funzioni che ho usato per scrivere questo codice!
 # 
