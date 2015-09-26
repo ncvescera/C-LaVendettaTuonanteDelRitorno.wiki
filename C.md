@@ -19,3 +19,13 @@ Questa funzione consente di aprire un file con le seguenti modalità:
 * w ---> scrittura, se il file non esiste viene creato
 * rb --> lettura binaria
 * wb --> scrittura binaria, se il file non esiste viene creato
+
+#FSCANF
+`int fscanf(FILE *stream, const char *format, ...)`
+
+Questa funzione permette di leggere un imput da un file.
+#GETENV
+`char *getenv(const char *name)`
+
+Questa funzione permette di leggere una variabile d'ambiente, nel miio caso "QUERY_STRING" e ritorna un puntatore a char.
+#SSCANF
