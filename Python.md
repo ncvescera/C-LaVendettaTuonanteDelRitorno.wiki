@@ -1,0 +1,1 @@
+Ecco i principali metodi e funzioni che ho utilizzato per scrivere questo codice!
