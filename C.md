@@ -29,3 +29,6 @@ Questa funzione permette di leggere un imput da un file.
 
 Questa funzione permette di leggere una variabile d'ambiente, nel miio caso "QUERY_STRING" e ritorna un puntatore a char.
 #SSCANF
+`int sscanf(char *s, char *format, punt1, punt2, ...)`
+
+Con questa funzione possiamo formattare ciò che restituisce getenv() per convertirlo in una stringa.
