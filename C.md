@@ -32,3 +32,6 @@ Questa funzione permette di leggere una variabile d'ambiente, nel miio caso "QUE
 `int sscanf(char *s, char *format, punt1, punt2, ...)`
 
 Con questa funzione possiamo formattare ciò che restituisce getenv() per convertirlo in una stringa.
+
+## NB
+provare ad prire il file con "a"
