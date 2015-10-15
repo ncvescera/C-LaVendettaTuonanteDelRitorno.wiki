@@ -35,7 +35,13 @@ Con questa funzione possiamo formattare ciò che restituisce getenv() per conver
 
 #FSEEK
 `PROTOTIPO`
+
 Questa funzione permette di accedere casualmente ad un file e posizionarsi in qualunqe posizione al suo interno. 
 
 In questoprogramma è stata usata per posizionarsi in cima al file.
 [DA FINIRE]
+
+#ORDINADATI
+`PROTOTIPO`
+
+Questa funzione implementa l'algoritmo bubbleSort per ordinare un vettore di record.[DA FINIRE]
