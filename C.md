@@ -33,5 +33,9 @@ Questa funzione permette di leggere una variabile d'ambiente, nel miio caso "QUE
 
 Con questa funzione possiamo formattare ciò che restituisce getenv() per convertirlo in una stringa.
 
-## NB
-provare ad prire il file con "a"
+#FSEEK
+`PROTOTIPO`
+Questa funzione permette di accedere casualmente ad un file e posizionarsi in qualunqe posizione al suo interno. 
+
+In questoprogramma è stata usata per posizionarsi in cima al file.
+[DA FINIRE]
